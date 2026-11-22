@@ -1,10 +1,10 @@
 # GI-Perso
 
-**Le gestionnaire personnel de comptes internet, mail et hébergements, gratuit.** Application Windows 10 / 11.
+**Le gestionnaire personnel de comptes internet, mail, hébergements et contacts, gratuit.** Application Windows 10 / 11.
 
-GI-Perso range au même endroit vos identifiants de sites, les réglages de vos boîtes mail et les accès
-à vos hébergements web. Les données sont chiffrées sur votre ordinateur, et l'application ne se
-connecte jamais à internet.
+GI-Perso range au même endroit vos identifiants de sites, les réglages de vos boîtes mail, les accès
+à vos hébergements web et votre carnet d'adresses. Les données sont chiffrées sur votre ordinateur,
+et l'application ne se connecte jamais à internet.
 
 ## Télécharger
 
@@ -20,6 +20,8 @@ Premier lancement : utilisateur `admin`, mot de passe `admin`, à changer aussit
 
 - Trois types de fiches : **comptes internet**, **comptes mail** (serveurs POP, SMTP, IMAP et ports),
   **hébergements** (fournisseur, FTP, MySQL)
+- **Contacts** : nom, prénom, photo, téléphone, mobile, e-mail, date d'anniversaire (avec rappel),
+  site internet, adresse, réseaux sociaux (Facebook, Instagram, LinkedIn, X, TikTok, YouTube) et notes
 - **Catégories** personnalisables, filtre, regroupement, tri et recherche instantanée
 - **Accès protégé** par utilisateur et mot de passe, plusieurs utilisateurs possibles
 - **Données chiffrées**, mots de passe masqués, presse-papiers vidé 30 secondes après une copie
