@@ -9,7 +9,9 @@ et l'application ne se connecte jamais à internet.
 ## Télécharger
 
 👉 **[Dernière version](https://github.com/web1099appli-lab/gi-perso/releases/latest)** :
-`GI-Perso-Setup-x.y.z.exe` (installeur, sans droits administrateur).
+`GI-Perso-Setup-x.y.z.exe` (installeur, sans droits administrateur) ou `GI-Perso-Portable-x.y.z.exe`
+(sans installation : les données sont rangées dans le dossier `GI-Perso-Donnees` à côté du programme,
+par exemple sur une clé USB ; elles s'ouvrent sur le PC et le compte Windows qui les ont créées).
 
 Le logiciel n'est pas signé par un certificat payant : si Windows affiche « Windows a protégé votre
 ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
